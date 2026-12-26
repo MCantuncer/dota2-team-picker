@@ -15,7 +15,7 @@
     "db:types": "supabase gen types typescript > supabase/database.types.ts"
   },
   "devDependencies": {
-    "deno": "^2.0.0",
-    "supabase": "^3.4.0"
+    "deno": "^2.9.10",
+    "supabase": "^3.8.0"
   }
 }
